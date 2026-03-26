@@ -1,0 +1,42 @@
+[
+  {
+    "objectID": "modules/01-introduction/01-welcome.html",
+    "href": "modules/01-introduction/01-welcome.html",
+    "title": "Welcome",
+    "section": "",
+    "text": "Start writing your first lesson here. Use Markdown syntax to format your content.\n\n\n\nKey concept one\nKey concept two\nKey concept three\n\n\n\n\nReplace this content with your lesson material.",
+    "crumbs": [
+      "Getting Started"
+    ]
+  },
+  {
+    "objectID": "modules/01-introduction/01-welcome.html#introduction",
+    "href": "modules/01-introduction/01-welcome.html#introduction",
+    "title": "Welcome",
+    "section": "",
+    "text": "Start writing your first lesson here. Use Markdown syntax to format your content.\n\n\n\nKey concept one\nKey concept two\nKey concept three\n\n\n\n\nReplace this content with your lesson material.",
+    "crumbs": [
+      "Getting Started"
+    ]
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "testingggggg",
+    "section": "",
+    "text": "Course Cover",
+    "crumbs": [
+      "Overview"
+    ]
+  },
+  {
+    "objectID": "index.html#who-this-is-for",
+    "href": "index.html#who-this-is-for",
+    "title": "testingggggg",
+    "section": "Who This Is For",
+    "text": "Who This Is For\nBeginners — no prior experience required.",
+    "crumbs": [
+      "Overview"
+    ]
+  }
+]
